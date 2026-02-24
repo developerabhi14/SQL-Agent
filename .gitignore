@@ -1,0 +1,5 @@
+.env
+.history
+myvenv/*
+myvenv/
+myvenv
